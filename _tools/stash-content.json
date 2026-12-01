@@ -1,0 +1,479 @@
+{
+  "en": {
+    "privacy_sections": [
+      [
+        "Who is responsible",
+        "Stash is developed by Aleksandr Shevliakov. For privacy questions, email littlegamesios@gmail.com."
+      ],
+      [
+        "Your saved content",
+        "Notes, links, text, collections, photos, videos, shopping items and reminder settings are stored on your device. Stash has no account system, advertising, tracking or analytics. The developer does not receive your saved library or searches. There is no developer-operated cloud sync or cloud AI service in this release."
+      ],
+      [
+        "Links and Apple services",
+        "To fetch a public caption or cover, Stash may request the saved public Instagram page without signing into your Instagram account. Instagram receives that network request. Opening the original post takes you to the source website or app, whose privacy policy applies. Optional text, speech recognition and compatible Apple Intelligence features run on the device; availability depends on the device and language. Source websites and their media hosts receive network information such as your IP address when these requests are made."
+      ],
+      [
+        "Location and reminders",
+        "Notifications are optional. If you enable nearby suggestions, Stash uses location and sends search coordinates and addresses to Apple Maps to find saved places or supermarkets. Reminder locations and settings are stored locally; Stash does not keep a travel history. You can change notification and location permissions in iPhone Settings. No precise location is sent to the developer."
+      ],
+      [
+        "Backups and export",
+        "You can export a backup with notes, collections, referenced media and your shopping list to Files. Copies saved to iCloud Drive are handled by Apple under your iCloud settings. Stash does not upload them to a developer server. Device backups may also contain app data. Keep or delete exported copies yourself; the developer cannot restore your library remotely."
+      ],
+      [
+        "Purchases",
+        "Apple processes App Store purchases and restoration. Stash uses verified StoreKit transactions to determine unlimited access. The developer does not receive your payment card details. Purchase and restore may require internet access. Apple’s Privacy Policy applies to Apple services."
+      ],
+      [
+        "Your choices",
+        "Delete individual notes or use Delete all data in Stash settings. Deleting the app removes its local data, subject to device backups you maintain. Exported files remain where you saved them until you delete them. An App Store purchase stays associated with your Apple Account and may be restored."
+      ],
+      [
+        "Support and this website",
+        "If you email support, we receive your address and what you choose to send, and use it to answer your request. You can request deletion of support correspondence. This static site uses GitHub Pages with no added analytics, cookies or external fonts. GitHub may process IP addresses and browser information to operate its hosting. See the GitHub Privacy Statement and Apple’s Privacy Policy linked below."
+      ]
+    ],
+    "support_sections": [
+      [
+        "How do I save a post?",
+        "Tap Share → Stash in the source app. If Stash is missing, look under More. Or copy a link and paste it with + in Stash. A saved link does not guarantee that the full post text or video can be extracted."
+      ],
+      [
+        "Can I create a collection while sharing?",
+        "Yes. In the Stash share sheet, choose an existing collection or create a new one before saving. You can also add a title there."
+      ],
+      [
+        "Why is only the link saved?",
+        "Some source apps do not share the full text or video. Stash keeps the link so you can return to the original. Add the caption, your own text or a file when you need more detail."
+      ],
+      [
+        "Where are my notes?",
+        "They stay on this device. Use Settings → Backup to save a copy to Files or iCloud Drive. Backups are manual; create a new copy after changes."
+      ],
+      [
+        "How do I restore a backup?",
+        "Open Settings → Backup → Restore from file. Existing notes are preserved. Referenced photos and videos are included in a full Stash backup. Enable restored reminders separately if needed."
+      ],
+      [
+        "How does the free limit work?",
+        "Keep up to 15 notes at once for free. Delete a note to free a space. Marking it as done keeps it in your library and still uses a space."
+      ],
+      [
+        "How do I restore Stash Plus?",
+        "Open Stash settings → Stash Plus → Restore purchases, using the Apple Account that made the purchase. An internet connection may be needed. Your saved notes stay on your device."
+      ],
+      [
+        "Why did no reminder arrive?",
+        "Allow notifications in iPhone Settings and check Focus or Scheduled Summary. Nearby suggestions also require location permission. Smart suggestions are optional and need enough information in the saved title or text."
+      ],
+      [
+        "What do nearby suggestions need?",
+        "Nearby suggestions are optional. Background suggestions need Always location access and Precise Location in iPhone Settings. Coverage depends on Apple Maps. You can disable them at any time."
+      ]
+    ],
+    "locale": "en-US",
+    "og_locale": "en_US",
+    "language": "English",
+    "language_label": "Language",
+    "navigation": "Main navigation",
+    "footer_label": "Useful links",
+    "skip": "Skip to content",
+    "home": "Stash home",
+    "back": "Back to Stash",
+    "home_nav": "Home",
+    "support_nav": "Support",
+    "privacy_nav": "Privacy",
+    "title": "Stash: Save It. Try It.",
+    "support_title": "A little help with Stash.",
+    "privacy_title": "Privacy policy",
+    "description": "Recipes to cook. Places to visit. Ideas to try. Keep the posts you love in one calm, searchable place.",
+    "support_description": "Help with saving posts to Stash, collections, backups, Stash Plus purchases and optional reminders.",
+    "privacy_description": "How Stash stores your notes, handles optional permissions, uses Apple services and processes support requests.",
+    "eyebrow": "Your own little stash",
+    "headline": [
+      "Good ideas.",
+      "Worth keeping."
+    ],
+    "explore": "Take a look inside",
+    "availability": "iPhone & iPad · Coming soon on the App Store",
+    "collage_alt": "A collage of shakshuka, a seaside café, pasta and a yoga mat, with the Stash bookmark.",
+    "collage_caption": "For all the things you want to try.",
+    "how": "From someday to saved",
+    "feature_heading": "Found it? Keep it close.",
+    "features": [
+      [
+        "save",
+        "Save in a moment",
+        "Share a post to Stash, give it a name and choose a collection. Or simply paste a link."
+      ],
+      [
+        "find",
+        "Find it when you need it",
+        "Search titles, text, ingredients and your own notes. Browse your saves in a list or grid."
+      ],
+      [
+        "use",
+        "Make something of it",
+        "Follow a recipe in cooking mode. Keep a shopping list. Let an optional reminder bring an idea back."
+      ]
+    ],
+    "inside": "Meet Stash",
+    "app_heading": "A little less scrolling.",
+    "app_intro": "Your saved ideas, with room to actually use them.",
+    "screens": [
+      [
+        "home",
+        "Everything in reach",
+        "Recent saves, your collections and a quick search.",
+        "Stash home screen with recent saves, search and collections."
+      ],
+      [
+        "recipe",
+        "Your post, your notes",
+        "Keep the original link. Add your own title and text.",
+        "A saved recipe with ingredients, steps and a link to the original."
+      ],
+      [
+        "cooking",
+        "Ready to cook",
+        "Check off ingredients and follow the steps at your pace.",
+        "Stash cooking mode with a recipe and preparation steps."
+      ]
+    ],
+    "swipe": "Swipe through the app",
+    "demo": "Screens show built-in examples.",
+    "simple": "Keep it simple",
+    "simple_heading": "A small collection. Or a big one.",
+    "pricing": "Keep 15 notes at a time for free. Deleting a note frees a space. Stash Plus adds unlimited saves with one purchase, without a subscription.",
+    "questions": "How does Stash work?",
+    "local_title": "Your library, on your device.",
+    "local_text": "No Stash account to create. Export a backup to Files or iCloud Drive whenever you want.",
+    "end_title": "Your next good idea has a home.",
+    "updated": "Updated 1 December 2026",
+    "support_intro": "Start with the questions below. If you still need a hand, we are an email away.",
+    "privacy_intro": "Your saved library stays on your device. Here is how the app, optional services and this website handle information.",
+    "contact_title": "Still need a hand?",
+    "contact_text": "Tell us your iPhone or iPad model, iOS version, Stash version and what happened.",
+    "contact_note": "Please leave out passwords and private content you do not want to share. Support cannot access your library remotely.",
+    "services": "Service privacy policies"
+  },
+  "ru": {
+    "privacy_sections": [
+      [
+        "Кто отвечает за приложение",
+        "Разработчик Stash — Aleksandr Shevliakov. Вопросы о конфиденциальности: littlegamesios@gmail.com."
+      ],
+      [
+        "Сохранённое содержимое",
+        "Заметки, ссылки, текст, подборки, фото, видео, список покупок и настройки напоминаний хранятся на устройстве. В Stash нет аккаунтов, рекламы, трекинга и аналитики. Разработчик не получает вашу библиотеку и поисковые запросы. В этой версии нет облачной синхронизации разработчика и подключённого облачного ИИ."
+      ],
+      [
+        "Ссылки и сервисы Apple",
+        "Для загрузки публичной подписи или обложки Stash может запросить сохранённую публичную страницу Instagram без входа в аккаунт. Instagram получает этот сетевой запрос. Оригинал открывается в исходном приложении или на сайте, где действует их политика. Дополнительное распознавание текста, речи и совместимые функции Apple Intelligence работают на устройстве; доступность зависит от устройства и языка. При таких запросах сайты-источники и серверы изображений получают сетевую информацию, например IP-адрес."
+      ],
+      [
+        "Геолокация и напоминания",
+        "Уведомления необязательны. При включении подсказок рядом Stash использует геолокацию и передаёт координаты поиска и адреса в Apple Maps, чтобы найти сохранённые места или магазины. Места напоминаний и настройки хранятся локально; история перемещений не ведётся. Разрешения меняются в настройках iPhone. Разработчик не получает точную геопозицию."
+      ],
+      [
+        "Копии и экспорт",
+        "Полную копию с заметками, подборками, связанными файлами и списком покупок можно сохранить в «Файлы». Копии в iCloud Drive обрабатывает Apple согласно вашим настройкам iCloud. Stash не отправляет их на сервер разработчика. Данные также могут входить в резервную копию устройства. Управляйте экспортированными файлами самостоятельно; разработчик не может удалённо восстановить библиотеку."
+      ],
+      [
+        "Покупки",
+        "Покупки и восстановление обрабатывает Apple. Stash проверяет транзакции StoreKit для доступа к безлимиту. Разработчик не получает данные банковской карты. Для покупки и восстановления может потребоваться интернет. К сервисам Apple применяется политика Apple."
+      ],
+      [
+        "Удаление и выбор",
+        "Удаляйте отдельные заметки или все данные в настройках Stash. При удалении приложения локальные данные удаляются с учётом резервных копий устройства. Экспортированные файлы остаются там, куда вы их сохранили, пока вы их не удалите. Покупка App Store остаётся связана с Apple Account и может быть восстановлена."
+      ],
+      [
+        "Поддержка и сайт",
+        "При обращении по email мы получаем ваш адрес и отправленные вами сведения и используем их для ответа. Можно запросить удаление переписки. Этот статический сайт размещён на GitHub Pages без добавленных аналитики, cookies и внешних шрифтов. GitHub может обрабатывать IP-адреса и сведения о браузере для работы хостинга. Ссылки на политики GitHub и Apple приведены ниже."
+      ]
+    ],
+    "support_sections": [
+      [
+        "Как сохранить публикацию?",
+        "Нажмите «Поделиться» → Stash в исходном приложении. Если Stash не видно, проверьте «Ещё». Или скопируйте ссылку и вставьте через «+». Сохранение ссылки не гарантирует извлечение всего текста или видео."
+      ],
+      [
+        "Можно создать подборку прямо при сохранении?",
+        "Да. В меню Stash через «Поделиться» выбери свою подборку или создай новую перед сохранением. Там же можно сразу дать карточке название."
+      ],
+      [
+        "Почему сохранилась только ссылка?",
+        "Не все приложения передают полный текст или видео. Stash сохраняет ссылку, чтобы можно было вернуться к оригиналу. При необходимости добавь подпись, свой текст или файл вручную."
+      ],
+      [
+        "Где хранятся заметки?",
+        "На этом устройстве. В «Настройки → Резервная копия» можно создать копию в «Файлах» или iCloud Drive. Копии создаются вручную; обновляйте их после изменений."
+      ],
+      [
+        "Как восстановить копию?",
+        "Откройте «Настройки → Резервная копия → Восстановить из файла». Существующие заметки сохраняются. Полная копия Stash включает связанные фото и видео. При необходимости отдельно включите восстановленные напоминания."
+      ],
+      [
+        "Как работает бесплатный лимит?",
+        "Бесплатно — 15 карточек одновременно. Удаление освобождает место. Отмеченная как выполненная карточка продолжает занимать место."
+      ],
+      [
+        "Как восстановить Stash Plus?",
+        "Открой настройки Stash → Stash Plus → «Восстановить покупки» с Apple Account, на котором совершена покупка. Может понадобиться интернет. Сохранённые карточки остаются на устройстве."
+      ],
+      [
+        "Почему нет напоминания?",
+        "Разрешите уведомления в настройках iPhone, проверьте «Фокусирование» и сводку уведомлений. Для подсказок рядом нужно разрешение геолокации. Умные подсказки включаются по желанию и зависят от содержания названия и текста."
+      ],
+      [
+        "Что нужно для подсказок поблизости?",
+        "Геоподсказки включаются по желанию. Для работы в фоне разреши доступ к геолокации «Всегда» и точную геопозицию в настройках iPhone. Доступность мест зависит от Apple Maps. Подсказки можно выключить в любой момент."
+      ]
+    ],
+    "locale": "ru",
+    "og_locale": "ru_RU",
+    "language": "Русский",
+    "language_label": "Язык",
+    "navigation": "Навигация",
+    "footer_label": "Полезные ссылки",
+    "skip": "К содержимому",
+    "home": "На главную Stash",
+    "back": "На главную Stash",
+    "home_nav": "Главная",
+    "support_nav": "Поддержка",
+    "privacy_nav": "Конфиденциальность",
+    "title": "Stash — сохраняй и пробуй",
+    "support_title": "Поможем со Stash.",
+    "privacy_title": "Политика конфиденциальности",
+    "description": "Рецепты, места и идеи, которые хочется попробовать. Сохраняй посты в одном месте и быстро находи нужное.",
+    "support_description": "Ответы о сохранении постов в Stash, подборках, резервных копиях, покупке Stash Plus и напоминаниях.",
+    "privacy_description": "Как Stash хранит заметки, использует разрешения и сервисы Apple и обрабатывает обращения в поддержку.",
+    "eyebrow": "Твой маленький Stash",
+    "headline": [
+      "Хорошие идеи.",
+      "Всегда под рукой."
+    ],
+    "explore": "Заглянуть в приложение",
+    "availability": "iPhone и iPad · Скоро в App Store",
+    "collage_alt": "Коллаж: шакшука, кафе у моря, паста и коврик для йоги с закладкой Stash.",
+    "collage_caption": "Для всего, что хочется попробовать.",
+    "how": "От «когда-нибудь» к сохранённому",
+    "feature_heading": "Понравилось? Сохрани.",
+    "features": [
+      [
+        "save",
+        "Сохраняй за пару нажатий",
+        "Отправь пост в Stash через «Поделиться», дай ему название и выбери подборку. Или просто вставь ссылку."
+      ],
+      [
+        "find",
+        "Находи в нужный момент",
+        "Ищи по названиям, тексту, ингредиентам и своим заметкам. Переключайся между списком и сеткой."
+      ],
+      [
+        "use",
+        "Пробуй то, что понравилось",
+        "Открой рецепт в режиме готовки. Собери список покупок. Включи напоминания, если хочешь вернуться к идеям позже."
+      ]
+    ],
+    "inside": "Знакомься, Stash",
+    "app_heading": "Меньше листать. Больше находить.",
+    "app_intro": "Твои сохранённые идеи, к которым удобно возвращаться.",
+    "screens": [
+      [
+        "home",
+        "Всё рядом",
+        "Последние карточки, подборки и быстрый поиск.",
+        "Главная Stash с последними карточками, поиском и подборками."
+      ],
+      [
+        "recipe",
+        "Пост и твои заметки",
+        "Ссылка на оригинал, своё название и свой текст.",
+        "Сохранённый рецепт с ингредиентами, шагами и ссылкой на оригинал."
+      ],
+      [
+        "cooking",
+        "Можно готовить",
+        "Отмечай ингредиенты и следуй шагам в своём темпе.",
+        "Режим готовки Stash с рецептом и шагами приготовления."
+      ]
+    ],
+    "swipe": "Листай экраны",
+    "demo": "На экранах — встроенные примеры.",
+    "simple": "Всё просто",
+    "simple_heading": "Для маленьких и больших коллекций.",
+    "pricing": "15 карточек одновременно — бесплатно. Удаление освобождает место. Stash Plus открывает безлимитные сохранения одной покупкой, без подписки.",
+    "questions": "Как пользоваться Stash?",
+    "local_title": "Твоя библиотека — на твоём устройстве.",
+    "local_text": "Аккаунт Stash не нужен. Сохраняй резервную копию в «Файлы» или iCloud Drive, когда захочешь.",
+    "end_title": "У хороших идей теперь есть место.",
+    "updated": "Обновлено 1 декабря 2026",
+    "support_intro": "Здесь — ответы на частые вопросы. Если не нашлось нужного, напиши нам.",
+    "privacy_intro": "Библиотека сохранённого хранится на твоём устройстве. Здесь описано, как приложение, дополнительные сервисы и этот сайт используют информацию.",
+    "contact_title": "Нужна помощь?",
+    "contact_text": "Напиши модель iPhone или iPad, версию iOS, версию Stash и что произошло.",
+    "contact_note": "Не отправляй пароли и личные материалы, которыми не хочешь делиться. Поддержка не имеет удалённого доступа к твоей библиотеке.",
+    "services": "Политики сервисов"
+  },
+  "es": {
+    "privacy_sections": [
+      [
+        "Responsable",
+        "Stash está desarrollado por Aleksandr Shevliakov. Para consultas de privacidad: littlegamesios@gmail.com."
+      ],
+      [
+        "Contenido guardado",
+        "Las notas, enlaces, textos, colecciones, fotos, vídeos, lista de la compra y ajustes de recordatorios se guardan en tu dispositivo. Stash no tiene cuentas, anuncios, seguimiento ni analítica. El desarrollador no recibe tu biblioteca ni tus búsquedas. Esta versión no tiene sincronización ni IA en la nube del desarrollador."
+      ],
+      [
+        "Enlaces y servicios de Apple",
+        "Para obtener un texto público o una portada, Stash puede solicitar la página pública guardada de Instagram sin iniciar sesión. Instagram recibe esa solicitud de red. El original se abre en el sitio o la app de origen, donde se aplica su política. El reconocimiento opcional de texto y voz y las funciones compatibles de Apple Intelligence funcionan en el dispositivo; su disponibilidad depende del dispositivo y del idioma. Al realizar estas solicitudes, los sitios de origen y los servidores de sus imágenes reciben información de red, como tu dirección IP."
+      ],
+      [
+        "Ubicación y recordatorios",
+        "Las notificaciones son opcionales. Si activas las sugerencias cercanas, Stash usa la ubicación y envía coordenadas de búsqueda y direcciones a Apple Maps para encontrar lugares guardados o supermercados. Los lugares de recordatorios y ajustes se guardan localmente; no se conserva un historial de desplazamientos. Puedes cambiar los permisos en Ajustes del iPhone. El desarrollador no recibe tu ubicación exacta."
+      ],
+      [
+        "Copias y exportación",
+        "Puedes exportar una copia con notas, colecciones, archivos relacionados y lista de la compra a Archivos. Apple gestiona las copias guardadas en iCloud Drive según tus ajustes. Stash no las envía a un servidor del desarrollador. Las copias del dispositivo también pueden incluir datos de la app. Gestiona tus archivos exportados; el desarrollador no puede recuperar tu biblioteca a distancia."
+      ],
+      [
+        "Compras",
+        "Apple procesa las compras y su restauración. Stash verifica las transacciones de StoreKit para determinar el acceso ilimitado. El desarrollador no recibe datos de tu tarjeta. Comprar y restaurar puede requerir internet. Los servicios de Apple se rigen por su política de privacidad."
+      ],
+      [
+        "Tus opciones",
+        "Elimina notas individuales o todos los datos desde los ajustes de Stash. Al borrar la app se eliminan sus datos locales, sin perjuicio de las copias del dispositivo. Los archivos exportados permanecen donde los guardaste hasta que los elimines. Una compra del App Store sigue asociada a tu cuenta de Apple y puede restaurarse."
+      ],
+      [
+        "Ayuda y sitio web",
+        "Si escribes a soporte, recibimos tu dirección y la información que decidas enviar para responderte. Puedes solicitar que se elimine la correspondencia. Este sitio estático usa GitHub Pages sin analítica, cookies ni fuentes externas añadidas. GitHub puede procesar direcciones IP y datos del navegador para operar el alojamiento. Consulta las políticas de GitHub y Apple enlazadas abajo."
+      ]
+    ],
+    "support_sections": [
+      [
+        "¿Cómo guardo una publicación?",
+        "Toca Compartir → Stash en la app de origen. Si no aparece, busca en Más. También puedes copiar un enlace y pegarlo con +. Guardar un enlace no garantiza extraer todo el texto o el vídeo."
+      ],
+      [
+        "¿Puedo crear una colección al compartir?",
+        "Sí. En el menú de Stash al compartir, elige una colección existente o crea una nueva antes de guardar. También puedes añadir un título en ese momento."
+      ],
+      [
+        "¿Por qué solo se ha guardado el enlace?",
+        "Algunas apps no comparten todo el texto o el vídeo. Stash conserva el enlace para volver al original. Puedes añadir el texto de la publicación, tus notas o un archivo manualmente."
+      ],
+      [
+        "¿Dónde están mis notas?",
+        "En este dispositivo. Usa Ajustes → Copia de seguridad para crear una copia en Archivos o iCloud Drive. Las copias son manuales; crea una nueva tras hacer cambios."
+      ],
+      [
+        "¿Cómo restauro una copia?",
+        "Abre Ajustes → Copia de seguridad → Restaurar desde archivo. Las notas actuales se conservan. Una copia completa de Stash incluye las fotos y vídeos relacionados. Activa los recordatorios restaurados por separado si hace falta."
+      ],
+      [
+        "¿Cómo funciona el límite gratis?",
+        "Puedes guardar 15 notas a la vez gratis. Borra una nota para liberar espacio. Marcarla como hecha no la elimina ni libera espacio."
+      ],
+      [
+        "¿Cómo restauro Stash Plus?",
+        "Abre los ajustes de Stash → Stash Plus → Restaurar compras con la cuenta de Apple que utilizaste para comprar. Puede ser necesaria una conexión a internet. Tus notas guardadas permanecen en el dispositivo."
+      ],
+      [
+        "¿Por qué no llegó un recordatorio?",
+        "Permite las notificaciones en Ajustes del iPhone y revisa Concentración o el resumen programado. Las sugerencias cercanas también necesitan permiso de ubicación. Las sugerencias inteligentes son opcionales y necesitan suficiente información en el título o texto."
+      ],
+      [
+        "¿Qué necesitan las sugerencias cercanas?",
+        "Son opcionales. Para recibirlas en segundo plano, permite el acceso a la ubicación Siempre y activa Ubicación precisa en los ajustes del iPhone. La cobertura depende de Apple Maps. Puedes desactivarlas cuando quieras."
+      ]
+    ],
+    "locale": "es-ES",
+    "og_locale": "es_ES",
+    "language": "Español",
+    "language_label": "Idioma",
+    "navigation": "Navegación principal",
+    "footer_label": "Enlaces útiles",
+    "skip": "Ir al contenido",
+    "home": "Inicio de Stash",
+    "back": "Volver a Stash",
+    "home_nav": "Inicio",
+    "support_nav": "Ayuda",
+    "privacy_nav": "Privacidad",
+    "title": "Stash: guarda y prueba",
+    "support_title": "Una mano con Stash.",
+    "privacy_title": "Política de privacidad",
+    "description": "Recetas, lugares e ideas que quieres probar. Guarda tus publicaciones favoritas y encuéntralas cuando las necesites.",
+    "support_description": "Ayuda para guardar publicaciones en Stash, crear colecciones, hacer copias de seguridad, comprar Stash Plus y usar recordatorios opcionales.",
+    "privacy_description": "Cómo Stash guarda tus notas, utiliza permisos opcionales y servicios de Apple y gestiona las consultas de ayuda.",
+    "eyebrow": "Tu pequeño Stash",
+    "headline": [
+      "Buenas ideas.",
+      "Siempre a mano."
+    ],
+    "explore": "Descubre la app",
+    "availability": "iPhone y iPad · Próximamente en el App Store",
+    "collage_alt": "Un collage de shakshuka, un café junto al mar, pasta y una esterilla de yoga con el marcador de Stash.",
+    "collage_caption": "Para todo lo que quieres probar.",
+    "how": "De «algún día» a guardado",
+    "feature_heading": "¿Te gusta? Guárdalo.",
+    "features": [
+      [
+        "save",
+        "Guarda en un momento",
+        "Comparte una publicación con Stash, ponle un título y elige una colección. O simplemente pega un enlace."
+      ],
+      [
+        "find",
+        "Encuentra lo que necesitas",
+        "Busca en títulos, textos, ingredientes y tus propias notas. Elige la vista de lista o cuadrícula."
+      ],
+      [
+        "use",
+        "Dale vida a tus ideas",
+        "Sigue una receta en el modo cocina. Prepara una lista de la compra. Activa recordatorios si quieres volver a una idea más tarde."
+      ]
+    ],
+    "inside": "Conoce Stash",
+    "app_heading": "Menos buscar. Más encontrar.",
+    "app_intro": "Tus ideas guardadas, listas para cuando las necesites.",
+    "screens": [
+      [
+        "home",
+        "Todo a mano",
+        "Guardados recientes, colecciones y búsqueda rápida.",
+        "Inicio de Stash con guardados recientes, búsqueda y colecciones."
+      ],
+      [
+        "recipe",
+        "Tu publicación y tus notas",
+        "El enlace original, tu propio título y tu texto.",
+        "Una receta guardada con ingredientes, pasos y enlace al original."
+      ],
+      [
+        "cooking",
+        "A cocinar",
+        "Marca ingredientes y sigue los pasos a tu ritmo.",
+        "Modo cocina de Stash con una receta y sus pasos de preparación."
+      ]
+    ],
+    "swipe": "Desliza para ver la app",
+    "demo": "Las pantallas muestran ejemplos incluidos en la app.",
+    "simple": "Así de sencillo",
+    "simple_heading": "Para colecciones grandes y pequeñas.",
+    "pricing": "Guarda hasta 15 notas a la vez gratis. Al borrar una, liberas espacio. Stash Plus ofrece guardados ilimitados con una sola compra, sin suscripción.",
+    "questions": "¿Cómo funciona Stash?",
+    "local_title": "Tu biblioteca, en tu dispositivo.",
+    "local_text": "No necesitas una cuenta de Stash. Exporta una copia de seguridad a Archivos o iCloud Drive cuando quieras.",
+    "end_title": "Tu próxima gran idea ya tiene sitio.",
+    "updated": "Actualizado el 1 de diciembre de 2026",
+    "support_intro": "Empieza por las preguntas frecuentes. Si necesitas más ayuda, escríbenos.",
+    "privacy_intro": "Tu biblioteca guardada se almacena en tu dispositivo. Aquí explicamos cómo la app, los servicios opcionales y este sitio tratan la información.",
+    "contact_title": "¿Necesitas ayuda?",
+    "contact_text": "Indica el modelo de tu iPhone o iPad, la versión de iOS, la versión de Stash y qué ha ocurrido.",
+    "contact_note": "No envíes contraseñas ni contenido privado que no quieras compartir. El equipo de ayuda no puede acceder a tu biblioteca de forma remota.",
+    "services": "Políticas de los servicios"
+  }
+}

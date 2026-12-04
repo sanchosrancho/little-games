@@ -48,7 +48,7 @@ def frame(lang, kind, body):
   <meta property="og:type" content="website"><meta property="og:site_name" content="PinWhim">
   <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
   <meta property="og:url" content="{canonical}"><meta property="og:locale" content="{t['og_locale']}">
-  <meta property="og:image" content="{ORIGIN + ASSETS}collage.jpg"><meta property="og:image:alt" content="{e(t['collage_alt'])}">
+  <meta property="og:image" content="{ORIGIN + ASSETS}collage.jpg?v=20261204-2"><meta property="og:image:alt" content="{e(t['collage_alt'])}">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="{ASSETS}icon.png"><link rel="apple-touch-icon" href="{ASSETS}icon.png">
   <link rel="stylesheet" href="{BASE}style.css?v=20261204">
@@ -72,12 +72,12 @@ def frame(lang, kind, body):
 def landing(lang):
     t = DATA[lang]
     features = ''.join(f'<article class="feature"><span class="feature-icon {k}">{icon(k)}</span><h3>{e(heading)}</h3><p>{e(text)}</p></article>' for k, heading, text in t['features'])
-    screens = ''.join(f'''<figure class="screen"><div class="phone"><img src="{ASSETS}{lang}-{name}.jpg" width="720" height="1565" alt="{e(alt)}" loading="lazy" decoding="async"></div><figcaption><span class="step">0{i}</span><h3>{e(title)}</h3><p>{e(text)}</p></figcaption></figure>''' for i, (name, title, text, alt) in enumerate(t['screens'], 1))
+    screens = ''.join(f'''<figure class="screen"><div class="phone"><img src="{ASSETS}{lang}-{name}.jpg?v=20261204-2" width="720" height="1565" alt="{e(alt)}" loading="lazy" decoding="async"></div><figcaption><span class="step">0{i}</span><h3>{e(title)}</h3><p>{e(text)}</p></figcaption></figure>''' for i, (name, title, text, alt) in enumerate(t['screens'], 1))
     return frame(lang, '', f'''
     <section class="wrap hero" aria-labelledby="hero-title">
       <div class="hero-copy"><div><p class="eyebrow">{e(t['eyebrow'])}</p><h1 id="hero-title">{e(t['headline'][0])}<br><span class="gradient">{e(t['headline'][1])}</span></h1></div>
       <div class="hero-intro"><p class="lead">{e(t['description'])}</p><a class="button primary" href="#app">{e(t['explore'])}{icon('arrow')}</a><p class="availability"><span aria-hidden="true"></span>{e(t['availability'])}</p></div></div>
-      <figure class="hero-art"><img src="{ASSETS}collage.jpg" width="1920" height="823" alt="{e(t['collage_alt'])}" fetchpriority="high"><figcaption>{e(t['collage_caption'])}</figcaption></figure>
+      <figure class="hero-art"><img src="{ASSETS}collage.jpg?v=20261204-2" width="1920" height="823" alt="{e(t['collage_alt'])}" fetchpriority="high"><figcaption>{e(t['collage_caption'])}</figcaption></figure>
     </section>
     <section class="wrap section" id="how-it-works" aria-labelledby="features-title"><p class="eyebrow">{e(t['how'])}</p><h2 id="features-title">{e(t['feature_heading'])}</h2><div class="features">{features}</div></section>
     <section class="app-section section" id="app" aria-labelledby="app-title"><div class="wrap"><div class="section-heading"><div><p class="eyebrow">{e(t['inside'])}</p><h2 id="app-title">{e(t['app_heading'])}</h2></div><p>{e(t['app_intro'])}</p></div><p class="swipe-hint">{e(t['swipe'])} →</p><div class="screens">{screens}</div><p class="demo-note">{e(t['demo'])}</p></div></section>

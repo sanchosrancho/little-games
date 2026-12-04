@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build Stash's nine static pages. Python 3 standard library only."""
+"""Build PinWhim's nine static pages. Python 3 standard library only."""
 import html
 import json
 from pathlib import Path
@@ -28,13 +28,13 @@ def icon(kind):
 
 def frame(lang, kind, body):
     t = DATA[lang]
-    title = t['title'] if not kind else t[kind + '_title'] + ' · Stash'
+    title = t['title'] if not kind else t[kind + '_title'] + ' · PinWhim'
     desc = t['description'] if not kind else t[kind + '_description']
     canonical = ORIGIN + url(lang, kind)
     alternates = ''.join(f'<link rel="alternate" hreflang="{DATA[l]["locale"]}" href="{ORIGIN + url(l, kind)}">' for l in DATA)
     languages = ''.join(f'<a href="{url(l, kind)}" lang="{l}" hreflang="{DATA[l]["locale"]}" aria-label="{e(DATA[l]["language"])}"' + (' aria-current="page"' if l == lang else '') + f'>{l.upper()}</a>' for l in DATA)
     nav = ''.join(f'<a href="{url(lang, k)}"' + (' aria-current="page"' if kind == k else '') + f'>{e(t[k + "_nav"])}</a>' for k in ['support', 'privacy'])
-    structured = json.dumps({'@context': 'https://schema.org', '@type': 'WebSite', 'name': 'Stash', 'url': ORIGIN + url(lang), 'inLanguage': t['locale']}, ensure_ascii=False)
+    structured = json.dumps({'@context': 'https://schema.org', '@type': 'WebSite', 'name': 'PinWhim', 'url': ORIGIN + url(lang), 'inLanguage': t['locale']}, ensure_ascii=False)
     return f'''<!doctype html>
 <html lang="{lang}">
 <head>
@@ -45,24 +45,24 @@ def frame(lang, kind, body):
   <title>{e(title)}</title>
   <link rel="canonical" href="{canonical}">
   {alternates}<link rel="alternate" hreflang="x-default" href="{ORIGIN + url('en', kind)}">
-  <meta property="og:type" content="website"><meta property="og:site_name" content="Stash">
+  <meta property="og:type" content="website"><meta property="og:site_name" content="PinWhim">
   <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
   <meta property="og:url" content="{canonical}"><meta property="og:locale" content="{t['og_locale']}">
   <meta property="og:image" content="{ORIGIN + ASSETS}collage.jpg"><meta property="og:image:alt" content="{e(t['collage_alt'])}">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="{ASSETS}icon.png"><link rel="apple-touch-icon" href="{ASSETS}icon.png">
-  <link rel="stylesheet" href="{BASE}style.css?v=20261201">
+  <link rel="stylesheet" href="{BASE}style.css?v=20261204">
   <script type="application/ld+json">{structured}</script>
 </head>
 <body>
   <a class="skip" href="#main">{e(t['skip'])}</a>
   <header class="wrap site-header" id="top">
-    <a class="brand" href="{url(lang)}" aria-label="{e(t['home'])}"><img src="{ASSETS}icon.png" width="38" height="38" alt=""><span>stash</span></a>
+    <a class="brand" href="{url(lang)}" aria-label="{e(t['home'])}"><img src="{ASSETS}icon.png" width="38" height="38" alt=""><span>PinWhim</span></a>
     <nav aria-label="{e(t['navigation'])}">{nav}<span class="languages" aria-label="{e(t['language_label'])}">{languages}</span></nav>
   </header>
   <main id="main">{body}</main>
   <footer class="wrap site-footer">
-    <div><a class="wordmark" href="{url(lang)}">stash</a><p>© 2026 Aleksandr Shevliakov</p></div>
+    <div><a class="wordmark" href="{url(lang)}">PinWhim</a><p>© 2026 Aleksandr Shevliakov</p></div>
     <nav aria-label="{e(t['footer_label'])}"><a href="{url(lang, 'support')}">{e(t['support_nav'])}</a><a href="{url(lang, 'privacy')}">{e(t['privacy_nav'])}</a><a href="mailto:littlegamesios@gmail.com">littlegamesios@gmail.com</a></nav>
   </footer>
 </body>
@@ -91,15 +91,15 @@ def document(lang, kind):
     intro = t[kind + '_intro']
     if kind == 'support':
         content = '<div class="faq">' + ''.join(f'<details><summary>{e(h)}<span aria-hidden="true">+</span></summary><div class="answer"><p>{e(p)}</p></div></details>' for h, p in t['support_sections']) + '</div>'
-        content += f'<section class="contact-card">{icon("mail")}<h2>{e(t["contact_title"])}</h2><p>{e(t["contact_text"])}</p><a class="email-link" href="mailto:littlegamesios@gmail.com?subject=Stash%20support">littlegamesios@gmail.com</a><p class="small">{e(t["contact_note"])}</p></section>'
+        content += f'<section class="contact-card">{icon("mail")}<h2>{e(t["contact_title"])}</h2><p>{e(t["contact_text"])}</p><a class="email-link" href="mailto:littlegamesios@gmail.com?subject=PinWhim%20support">littlegamesios@gmail.com</a><p class="small">{e(t["contact_note"])}</p></section>'
     else:
         content = ''.join(f'<section><h2>{e(h)}</h2><p>{e(p)}</p></section>' for h, p in t['privacy_sections'])
         content += '<section class="policy-links"><h2>' + e(t['services']) + '</h2><ul><li><a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy ↗</a></li><li><a href="https://www.apple.com/legal/privacy/data/en/apple-maps/">Apple Maps &amp; Privacy ↗</a></li><li><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement ↗</a></li></ul></section>'
-    return frame(lang, kind, f'<div class="wrap document {kind}"><a class="back-link" href="{url(lang)}">← {e(t["back"])}</a><header class="document-heading"><p class="eyebrow">Stash · {e(t["updated"])}</p><h1>{e(title)}</h1><p class="lead">{e(intro)}</p></header>{content}</div>')
+    return frame(lang, kind, f'<div class="wrap document {kind}"><a class="back-link" href="{url(lang)}">← {e(t["back"])}</a><header class="document-heading"><p class="eyebrow">PinWhim · {e(t["updated"])}</p><h1>{e(title)}</h1><p class="lead">{e(intro)}</p></header>{content}</div>')
 
 for lang in DATA:
     for kind in ['', 'support', 'privacy']:
         dest = ROOT / 'stash' / (lang if lang != 'en' else '') / kind / 'index.html'
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(landing(lang) if not kind else document(lang, kind))
-print('Built 9 Stash pages: en, ru, es')
+print('Built 9 PinWhim pages: en, ru, es')

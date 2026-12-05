@@ -74,6 +74,18 @@
       [
         "What do nearby suggestions need?",
         "Nearby suggestions are optional. Background suggestions need Always location access and Precise Location in iPhone Settings. Coverage depends on Apple Maps. You can disable them at any time."
+      ],
+      [
+        "Which license applies?",
+        "PinWhim uses Apple’s standard End User License Agreement (EULA). PinWhim Plus is a one-time App Store purchase, not a subscription. The final price appears before purchase. Your mandatory consumer rights are not affected."
+      ],
+      [
+        "What about saved content?",
+        "Save only content you may lawfully use and follow the source service’s terms. Saving a link, text or file does not transfer copyright or grant permission to redistribute it. Do not use PinWhim for unlawful content. Your library stays on your device; PinWhim has no public feed and the developer cannot inspect or delete it remotely."
+      ],
+      [
+        "How do I request a refund?",
+        "Apple handles App Store refund requests at reportaproblem.apple.com. The developer cannot issue App Store refunds directly."
       ]
     ],
     "locale": "en-US",
@@ -154,13 +166,14 @@
     "local_title": "Your library, on your device.",
     "local_text": "No PinWhim account to create. Export a backup to Files or iCloud Drive whenever you want.",
     "end_title": "Your next good idea has a home.",
-    "updated": "Updated 4 December 2026",
+    "updated": "Updated 5 December 2026",
     "support_intro": "Start with the questions below. If you still need a hand, we are an email away.",
     "privacy_intro": "Your saved library stays on your device. Here is how the app, optional services and this website handle information.",
     "contact_title": "Still need a hand?",
     "contact_text": "Tell us your iPhone or iPad model, iOS version, PinWhim version and what happened.",
     "contact_note": "Please leave out passwords and private content you do not want to share. Support cannot access your library remotely.",
-    "services": "Service privacy policies"
+    "services": "Service privacy policies",
+    "license_nav": "License (Apple EULA)"
   },
   "ru": {
     "privacy_sections": [
@@ -237,6 +250,18 @@
       [
         "Что нужно для подсказок поблизости?",
         "Геоподсказки включаются по желанию. Для работы в фоне разреши доступ к геолокации «Всегда» и точную геопозицию в настройках iPhone. Доступность мест зависит от Apple Maps. Подсказки можно выключить в любой момент."
+      ],
+      [
+        "Какая лицензия действует?",
+        "Для PinWhim действует стандартное лицензионное соглашение Apple (EULA). PinWhim Plus — разовая покупка в App Store. Итоговая цена показана перед покупкой. Обязательные права потребителя сохраняются."
+      ],
+      [
+        "Что с правами на сохранённое?",
+        "Сохраняйте только то, что вправе использовать, и соблюдайте условия источника. Сохранение ссылки, текста или файла не передаёт авторские права и не даёт разрешения на распространение. Не используйте PinWhim для незаконного контента. Библиотека остаётся на устройстве; публичной ленты нет, разработчик не может удалённо просматривать или удалять ваши материалы."
+      ],
+      [
+        "Как запросить возврат?",
+        "Возвраты покупок App Store рассматривает Apple на reportaproblem.apple.com. Разработчик не может оформить возврат напрямую."
       ]
     ],
     "locale": "ru",
@@ -317,13 +342,14 @@
     "local_title": "Твоя библиотека — на твоём устройстве.",
     "local_text": "Аккаунт PinWhim не нужен. Сохраняй резервную копию в «Файлы» или iCloud Drive, когда захочешь.",
     "end_title": "У хороших идей теперь есть место.",
-    "updated": "Обновлено 4 декабря 2026",
+    "updated": "Обновлено 5 декабря 2026",
     "support_intro": "Здесь — ответы на частые вопросы. Если не нашлось нужного, напиши нам.",
     "privacy_intro": "Библиотека сохранённого хранится на твоём устройстве. Здесь описано, как приложение, дополнительные сервисы и этот сайт используют информацию.",
     "contact_title": "Нужна помощь?",
     "contact_text": "Напиши модель iPhone или iPad, версию iOS, версию PinWhim и что произошло.",
     "contact_note": "Не отправляй пароли и личные материалы, которыми не хочешь делиться. Поддержка не имеет удалённого доступа к твоей библиотеке.",
-    "services": "Политики сервисов"
+    "services": "Политики сервисов",
+    "license_nav": "Лицензия Apple (EULA)"
   },
   "es": {
     "privacy_sections": [
@@ -400,6 +426,18 @@
       [
         "¿Qué necesitan las sugerencias cercanas?",
         "Son opcionales. Para recibirlas en segundo plano, permite el acceso a la ubicación Siempre y activa Ubicación precisa en los ajustes del iPhone. La cobertura depende de Apple Maps. Puedes desactivarlas cuando quieras."
+      ],
+      [
+        "¿Qué licencia se aplica?",
+        "PinWhim utiliza el acuerdo de licencia estándar de Apple (EULA). PinWhim Plus es una compra única del App Store, no una suscripción. El precio final se muestra antes de comprar. Tus derechos legales como consumidor no se ven afectados."
+      ],
+      [
+        "¿Qué ocurre con el contenido guardado?",
+        "Guarda solo contenido que puedas utilizar legalmente y respeta las condiciones del servicio de origen. Guardar un enlace, texto o archivo no transfiere los derechos de autor ni concede permiso para redistribuirlo. No utilices PinWhim para contenido ilícito. Tu biblioteca permanece en el dispositivo; no hay un feed público y el desarrollador no puede revisarla ni borrarla a distancia."
+      ],
+      [
+        "¿Cómo solicito un reembolso?",
+        "Apple gestiona las solicitudes de reembolso del App Store en reportaproblem.apple.com. El desarrollador no puede emitir reembolsos directamente."
       ]
     ],
     "locale": "es-ES",
@@ -480,12 +518,13 @@
     "local_title": "Tu biblioteca, en tu dispositivo.",
     "local_text": "No necesitas una cuenta de PinWhim. Exporta una copia de seguridad a Archivos o iCloud Drive cuando quieras.",
     "end_title": "Tu próxima gran idea ya tiene sitio.",
-    "updated": "Actualizado el 4 de diciembre de 2026",
+    "updated": "Actualizado el 5 de diciembre de 2026",
     "support_intro": "Empieza por las preguntas frecuentes. Si necesitas más ayuda, escríbenos.",
     "privacy_intro": "Tu biblioteca guardada se almacena en tu dispositivo. Aquí explicamos cómo la app, los servicios opcionales y este sitio tratan la información.",
     "contact_title": "¿Necesitas ayuda?",
     "contact_text": "Indica el modelo de tu iPhone o iPad, la versión de iOS, la versión de PinWhim y qué ha ocurrido.",
     "contact_note": "No envíes contraseñas ni contenido privado que no quieras compartir. El equipo de ayuda no puede acceder a tu biblioteca de forma remota.",
-    "services": "Políticas de los servicios"
+    "services": "Políticas de los servicios",
+    "license_nav": "Licencia de Apple (EULA)"
   }
 }

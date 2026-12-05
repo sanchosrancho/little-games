@@ -8,6 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = 'https://sanchosrancho.github.io'
 BASE = '/little-games/stash/'
 ASSETS = BASE + 'assets/'
+EULA = 'https://www.apple.com/legal/internet-services/itunes/dev/stdeula/'
 DATA = json.loads((Path(__file__).with_name('stash-content.json')).read_text())
 
 def e(text):
@@ -63,7 +64,7 @@ def frame(lang, kind, body):
   <main id="main">{body}</main>
   <footer class="wrap site-footer">
     <div><a class="wordmark" href="{url(lang)}">PinWhim</a><p>© 2026 Aleksandr Shevliakov</p></div>
-    <nav aria-label="{e(t['footer_label'])}"><a href="{url(lang, 'support')}">{e(t['support_nav'])}</a><a href="{url(lang, 'privacy')}">{e(t['privacy_nav'])}</a><a href="mailto:littlegamesios@gmail.com">littlegamesios@gmail.com</a></nav>
+    <nav aria-label="{e(t['footer_label'])}"><a href="{url(lang, 'support')}">{e(t['support_nav'])}</a><a href="{url(lang, 'privacy')}">{e(t['privacy_nav'])}</a><a href="{EULA}">{e(t["license_nav"])}</a><a href="mailto:littlegamesios@gmail.com">littlegamesios@gmail.com</a></nav>
   </footer>
 </body>
 </html>
@@ -91,6 +92,7 @@ def document(lang, kind):
     intro = t[kind + '_intro']
     if kind == 'support':
         content = '<div class="faq">' + ''.join(f'<details><summary>{e(h)}<span aria-hidden="true">+</span></summary><div class="answer"><p>{e(p)}</p></div></details>' for h, p in t['support_sections']) + '</div>'
+        content += f'<p class="policy-links"><a href="{EULA}">{e(t["license_nav"])} ↗</a> · <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com ↗</a></p>'
         content += f'<section class="contact-card">{icon("mail")}<h2>{e(t["contact_title"])}</h2><p>{e(t["contact_text"])}</p><a class="email-link" href="mailto:littlegamesios@gmail.com?subject=PinWhim%20support">littlegamesios@gmail.com</a><p class="small">{e(t["contact_note"])}</p></section>'
     else:
         content = ''.join(f'<section><h2>{e(h)}</h2><p>{e(p)}</p></section>' for h, p in t['privacy_sections'])

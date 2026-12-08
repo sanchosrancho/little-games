@@ -73,7 +73,7 @@ def frame(lang, kind, body):
 def landing(lang):
     t = DATA[lang]
     features = ''.join(f'<article class="feature"><span class="feature-icon {k}">{icon(k)}</span><h3>{e(heading)}</h3><p>{e(text)}</p></article>' for k, heading, text in t['features'])
-    screens = ''.join(f'''<figure class="screen"><div class="phone"><img src="{ASSETS}{lang}-{name}.jpg?v=20261204-2" width="720" height="1565" alt="{e(alt)}" loading="lazy" decoding="async"></div><figcaption><span class="step">0{i}</span><h3>{e(title)}</h3><p>{e(text)}</p></figcaption></figure>''' for i, (name, title, text, alt) in enumerate(t['screens'], 1))
+    screens = ''.join(f'''<figure class="screen"><div class="phone"><img src="{ASSETS}{lang}-{name}.jpg?v=20261208" width="720" height="1564" alt="{e(alt)}" loading="lazy" decoding="async"></div><figcaption><span class="step">0{i}</span><h3>{e(title)}</h3><p>{e(text)}</p></figcaption></figure>''' for i, (name, title, text, alt) in enumerate(t['screens'], 1))
     return frame(lang, '', f'''
     <section class="wrap hero" aria-labelledby="hero-title">
       <div class="hero-copy"><div><p class="eyebrow">{e(t['eyebrow'])}</p><h1 id="hero-title">{e(t['headline'][0])}<br><span class="gradient">{e(t['headline'][1])}</span></h1></div>

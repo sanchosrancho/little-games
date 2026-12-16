@@ -23,7 +23,7 @@ Court images are native build-12 screenshots from the app repository, exported t
 Original captures and provenance belong to apps/table-rivals/Release in little-apps.
 Header JPEGs are compressed exports of the generated cosmic header illustration;
 its source and exact prompt are in Release/creative-assets/cosmic-header-provenance.json.
-The SVG icon uses the app's indigo, cyan, pink and gold palette.
+Updated 17 December 2026: icon-v2.png (180px) and favicon-v2.png (64px) are exports of the new neon app icon. Source artwork and exact built-in image_gen prompt live in apps/table-rivals/Release/creative-assets/table-rivals-icon-v2-provenance.json in little-apps.
 
 Seven tabs work with keyboard navigation. All seven panels remain readable without
 JavaScript. English/Russian, widths 320/390/768/1280, loaded images and local links
